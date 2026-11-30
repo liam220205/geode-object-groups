@@ -41,11 +41,8 @@ protected:
 
     
     bool ccTouchBegan(CCTouch*, CCEvent*) override {
-        if (m_input->getInputNode()->m_selected) {
-            return true; // swallow
-        }
-        return false;
-    }
+    return true; // swallow touches
+}
     void ccTouchMoved(CCTouch*, CCEvent*) override {}
     void ccTouchEnded(CCTouch*, CCEvent*) override {}
     void ccTouchCancelled(CCTouch*, CCEvent*) override {}
